@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  canon:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: canon:latest
+    volumes:
+      - .:/app
+    working_dir: /app
+    user: "1000:1000"
+    environment:
+      - CANON_DIR=/app/.canon
+    command: ["canon", "--help"]
