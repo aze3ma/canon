@@ -114,7 +114,7 @@ Download `canon-windows-amd64.exe` from [releases](https://github.com/aze3ma/can
 
 #### From Source
 
-**Prerequisites:** Go 1.25+
+**Prerequisites:** Go 1.23
 
 ```bash
 # Clone repository
