@@ -1,0 +1,25 @@
+# Binaries
+/canon
+*.exe
+dist/
+
+# Testing
+coverage.txt
+coverage.out
+*.test
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.log
+
+# Claude Code project files
+.claude/
+
