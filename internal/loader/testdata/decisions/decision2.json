@@ -1,0 +1,9 @@
+{
+    "id": "test-decision-2",
+    "status": "accepted",
+    "summary": "Second test decision",
+    "rationale": "Testing multiple file loading part 2",
+    "severity": "soft",
+    "scope": ["test"],
+    "tags": ["test"]
+}
