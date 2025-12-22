@@ -1,0 +1,53 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Build artifacts
+canon
+canon-*
+*.exe
+*.out
+coverage.out
+coverage.html
+
+# Test directories
+test-*
+*-test
+canon-test
+canon-import-test
+test-canon
+
+# Documentation
+*.md
+!README.md
+CONTRIBUTING.md
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor config
+.editorconfig
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Makefile
+Makefile
+
+# Temporary files
+*.tmp
+*.log
+
+
