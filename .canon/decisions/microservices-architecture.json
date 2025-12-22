@@ -1,0 +1,9 @@
+{
+  "id": "microservices-architecture",
+  "summary": "Adopt microservices architecture for core services",
+  "rationale": "Microservices enable independent scaling, deployment, and technology choices. Critical for team autonomy and system resilience. Each service owns its data and communicates via gRPC.",
+  "status": "accepted",
+  "severity": "hard",
+  "scope": ["architecture"],
+  "tags": ["microservices", "grpc", "architecture", "distributed-systems"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "no-orm-use-sqlc",
+  "summary": "Avoid ORMs, use sqlc for type-safe SQL",
+  "rationale": "ORMs add complexity and hide SQL performance issues. sqlc generates type-safe Go code from SQL queries, giving us compile-time safety without runtime overhead.",
+  "status": "accepted",
+  "severity": "soft",
+  "scope": ["backend", "database"],
+  "tags": ["database", "orm", "sqlc", "sql", "performance"]
+}

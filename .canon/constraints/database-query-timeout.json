@@ -1,0 +1,7 @@
+{
+  "id": "database-query-timeout",
+  "type": "timeout",
+  "limit_ms": 5000,
+  "scope": ["database"],
+  "severity": "hard"
+}

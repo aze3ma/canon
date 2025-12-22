@@ -1,0 +1,6 @@
+{
+  "id": "all-apis-require-auth",
+  "description": "All API endpoints must require authentication",
+  "scope": ["api"],
+  "severity": "hard"
+}

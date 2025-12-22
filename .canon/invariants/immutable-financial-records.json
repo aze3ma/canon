@@ -1,0 +1,6 @@
+{
+  "id": "immutable-financial-records",
+  "description": "Financial transaction records must never be updated or deleted, only appended",
+  "scope": ["database"],
+  "severity": "hard"
+}

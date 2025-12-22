@@ -1,0 +1,9 @@
+{
+  "id": "event-driven-async",
+  "summary": "Use event-driven architecture for async operations",
+  "rationale": "Event sourcing via Kafka enables audit trails, retry mechanisms, and decouples services. Critical for order processing, payments, and notifications.",
+  "status": "accepted",
+  "severity": "hard",
+  "scope": ["backend", "messaging"],
+  "tags": ["events", "kafka", "async", "messaging", "event-sourcing"]
+}

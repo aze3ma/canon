@@ -1,0 +1,9 @@
+{
+  "id": "use-postgres-primary-db",
+  "summary": "Use PostgreSQL as primary database",
+  "rationale": "PostgreSQL chosen for ACID compliance, strong JSON support, and mature ecosystem. Handles complex queries and provides robust transaction support needed for financial operations.",
+  "status": "accepted",
+  "severity": "hard",
+  "scope": ["backend"],
+  "tags": ["database", "postgres", "sql", "backend"]
+}

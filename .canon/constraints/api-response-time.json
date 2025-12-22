@@ -1,0 +1,7 @@
+{
+  "id": "api-response-time",
+  "type": "latency",
+  "limit_ms": 200,
+  "scope": ["api"],
+  "severity": "soft"
+}

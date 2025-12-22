@@ -1,0 +1,6 @@
+{
+  "id": "use-structured-logging",
+  "description": "All logs must use structured logging format (JSON) for observability",
+  "scope": ["observability"],
+  "severity": "soft"
+}
